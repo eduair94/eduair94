@@ -84,7 +84,7 @@ I build the unglamorous middle of the internet: the scraper that survives the an
   <a href="https://github.com/eduair94/warframe">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-3-dark.svg" />
-      <img alt="warframe — Free real-time Warframe Market analytics &amp; platinum trading tools — live prime prices, set-vs-parts, ducat/relic/riven value, vaulted tracking &amp; flip finder. Live: warframe-app.digitalshopuy.com" src="./assets/repo-3-light.svg" width="412" />
+      <img alt="warframe — Free, fan-made Warframe market analytics: prime set, relic, ducat and riven values, price trends, vaulted tracking and flip finder. With a public API, MCP server and Agent Skill. Live: tennoledger.com" src="./assets/repo-3-light.svg" width="412" />
     </picture>
   </a>
   <a href="https://github.com/eduair94/gastos-gub-uy">
@@ -175,6 +175,6 @@ Open to consulting on scraping, automation and API work — or just a good bug r
     Cards above are rendered from the GitHub API by
     <a href="./scripts/render-cards.mjs"><code>scripts/render-cards.mjs</code></a>
     and committed to this repo — no third-party card service to go down.
-    Last updated: <!-- LAST_UPDATED -->2026-12-29<!-- /LAST_UPDATED -->
+    Last updated: <!-- LAST_UPDATED -->2026-12-30<!-- /LAST_UPDATED -->
   </sub>
 </p>
